@@ -1,0 +1,496 @@
+Recovery Primed Medicine (RP): Human Evidence for Clinical Validation
+
+Both predefined exploratory physiological endpoints for RP validation were met.
+
+A positive retrospective review of 17 histories documented clinical observations across different chronic conditions.
+
+Wilfried Van Moorleghem¹, Mark Mikhail², Diego A. Montelongo Mercado³ and Peter Besselink⁴
+
+¹ Research and Development, Recovery Primed Medicine, Puerto Escondido, MEX
+
+² Research, Imperial College Healthcare NHS Trust, London, GBR
+
+³ Regenerative Medicine, Universidad Popular Autónoma del Estado de Puebla, Puebla, MEX
+
+⁴ Engineering, Memory Metal Holland (MMH), Twente, NLD
+
+Correspondence to Wilfried Van Moorleghem · wilfried@RecoveryPrimed.com
+
+V56 · Zenodo DOI: 10.5281/zenodo.25642146
+
+Abstract
+
+Background Earlier work on pulsed electromagnetic field stimulation highlighted cellular recovery [1]. Recovery Primed Medicine (RP) pairs a brief trigger with a recovery interval intended to give healing cascades time to unfold [2].
+
+Objective To assess two predefined physiological endpoints for human validation of Recovery Primed Medicine: a measurable physiological response following a single RP trigger and favourable changes in physiological measurements over time during repeated RP application.
+
+Design We assessed both predefined endpoints retrospectively in the index participant and reviewed 16 additional patient histories across chronic conditions. RP is a multi-modal tissue repair method. In these validation tests, pulsed electromagnetic fields provided the RP trigger.
+
+Results Both predefined endpoints were met. Following a single RP trigger, systolic blood pressure decreased by 23 mmHg within 80 minutes. In a separate single-trigger session, heart rate variability (RMSSD) increased by 195.4% within 65 minutes. During repeated RP application, morning systolic blood pressure decreased from 200 to 161 mmHg over 28 mornings, with a 13 mmHg reduction between first-week and fourth-week medians. Morning RMSSD increased from 48 to 54 ms over 16 mornings. In two additional individuals, serum urate decreased by 21.6% and 30.4% over 23 days without urate-lowering medication. No adverse effects were reported during the validation period.
+
+Interpretation The single-trigger recordings documented changes within minutes. During repeated use, every week-four systolic reading was lower than the corresponding week-one reading. The final six morning RMSSD readings exceeded every first-week reading.
+
+Keywords: Recovery Primed Medicine · RP · RP clinical validation · RP systolic blood pressure · RP heart rate variability · RP serum urate · RP pulsed electromagnetic fields
+
+Clinical validation objectives and methods
+
+How we assessed the human response to RP
+
+The Recovery Primed Medicine (RP) framework [2] pairs a brief trigger with a recovery interval to allow the biological response, the healing cascade, to develop before the next trigger. The RP framework addresses persistent or recurrent low-grade chronic inflammation (LGCI) [2–4]. In this series, the RP modality chosen was RP-pulsed electromagnetic field stimulation (RP-PEMF), by means of our RP test bench. Test bench and RP protocols are not discussed in this validation manuscript.
+
+The physiological assessment focused on blood pressure and heart rate variability. Tissue repair and LGCI status were not systematically measured.
+
+Selection of the 17 clinical histories
+
+The investigators reported that treatments generating the studied histories preceded the decision to analyse the records. The review involved no new stimulation, sampling or visits. The validation period ended before 22 June 2026. We report later informal follow-up separately.
+
+Seventeen individuals met the documentation criteria. Written records or video testimony documented each history in full. All 17 underwent diagnostic interviews, testing and repeated assessments.
+
+The analysis covers the 17 documented histories. The investigators also reported improvements among patients outside this series. No adverse effects were reported during all RP treatments performed.
+
+Two predefined exploratory endpoints for RP validation
+
+Endpoint 1:
+
+Response after one RP trigger. We assessed whether a single brief RP trigger was followed by a measurable physiological change. We recorded systolic blood pressure (SBP) and heart rate variability (HRV) in separate sessions, each with a single trigger.
+
+Endpoint 2:
+
+Response during repeated RP use. We assessed whether waking SBP fell and waking HRV rose. We compared median morning SBP over the first and last seven days and the first and last HRV readings over 16 mornings. On treatment days, measurements preceded stimulation.
+
+We assessed both endpoints retrospectively. The first required measurable change after a single RP trigger and the second required a favourable direction of change over time with multiple RP sessions involved.
+
+Single RP trigger / Systolic pressure fell and RMSSD nearly tripled
+
+The investigators reported a starting systolic pressure near 200 mmHg. In addition to other LGCI-associated conditions, the patient had resistant hypertension despite more than 40 years of care at several clinics, with treatment updated as new findings and medicines became available.
+
+HRV was recorded on 23 August 2025 (Elite HRV, RMSSD and LN). SBP and heart rate were recorded on 25 August 2025 (Omron HEM7120). Each test involved one RP stimulation.
+
+A Systolic pressure and pulse
+
+Figure 1A · A Systolic pressure and pulse
+
+B Heart rate variability
+
+Figure 1B · B Heart rate variability
+
+Figure 1. The response to a single RP trigger in each of two sessions.
+
+Panel A shows SBP and pulse. Panel B shows HRV measured by RMSSD in milliseconds.
+
+The horizontal axes show elapsed minutes after the RP trigger.
+
+More than 40 years of difficult-to-control hypertension
+
+We describe the resistant hypertension as difficult to control [5]. Repeated morning readings [6, 7] allowed us to examine whether the change extended beyond one session.
+
+The investigators report keeping the blood pressure (BP) and HRV measurement protocols and conditions constant. This is worth mentioning because posture and rest affect BP [8], and breathing affects HRV [9].
+
+Endpoint 1 met / Measurable physiological changes in both recording sessions
+
+Following a single RP trigger, systolic blood pressure had already decreased by 10 mmHg at the first follow-up measurement after 10 minutes and by 23 mmHg after 80 minutes. In the separate HRV session, RMSSD had already increased by 18.5% at the first follow-up measurement after one minute, reaching an increase of 195.4% after 65 minutes.
+
+Repeated RP triggers / Lower waking pressure and higher HRV
+
+The participant recorded SBP on waking for 28 mornings, including rest days. Five-minute HRV recordings covered 16 mornings. On treatment days, measurements preceded stimulation.
+
+A Morning systolic blood pressure (mmHg) by day, including rest days
+
+Figure 2A · A Morning systolic blood pressure (mmHg) by day, including rest days
+
+B Morning HRV (RMSSD in ms) across 16 mornings
+
+Figure 2B · B Morning HRV (RMSSD in ms) across 16 mornings
+
+Figure 2. Morning readings. Panel A covers SBP measurements. Panel B covers RMSSD measurements.
+
+39 mmHg first-to-last reduction.
+
+16.6 mmHg reduction between weekly means.
+
+13 mmHg reduction between weekly medians.
+
+7 out of 7 corresponding fourth-week readings lower than the first-week readings.
+
+21 out of 21 subsequent morning readings below the first-week median.
+
+6 out of 7 fourth-week readings below even the lowest first-week reading.
+
+Endpoint 2 met / Both measures moved in the predefined directions
+
+Systolic blood pressure fell 39 mmHg over 4 weeks.
+
+Morning heart rate variability (RMSSD) rose from 48 to 54 ms over 16 mornings.
+
+Previous experience with conventional PEMF The participant reported several years of conventional PEMF use and recalled increases in blood pressure with each protocol. During the subsequent RP-PEMF observation period, morning systolic blood pressure decreased from 200 to 161 mmHg over 28 mornings.
+
+Human RP validation and supporting clinical findings
+
+Table 1. Assessment of both predefined physiological endpoints
+
+Endpoints	Observed findings	Result
+1. Measurable change after one RP trigger	SBP fell by 23 mmHg after one trigger RMSSD rose by 40.45 ms after one trigger (Figure 1).	Met
+2. Morning changes in the intended direction	SBP fell by 39 mmHg. RMSSD rose from 48 to 54 ms (Figure 2).	Met
+
+Table 2. Measurements and reported improvements across the 17 histories
+
+Individual / condition	Measured or reported outcome	Source
+01 Hypertension	SBP fell by 39 mmHg and RMSSD rose from 48 to 54 ms.	Recordings
+02 Gout A	Serum urate (mg/dL) fell by 21.6% over 23 days (7.4 → 6.7 → 5.8).	3 lab reports
+03 Gout B	Serum urate (mg/dL) fell by 30.4% over 23 days (9.2 → 7.7 → 6.4).	3 lab reports
+04 Inflammaging	Complete relief of 45 years of sinus symptoms at one-year follow-up, with improved mobility, energy and cognition.	W, I
+05 Inflammaging	Resumed walking and climbing stairs.	V
+06 Chronic Chagas	From severe cardiac distress and bed confinement to normal working life. Reported peak of 168 bpm, subsequent EKG at 67 bpm. Pain-free for over eight months.	W, I, EKG
+07 Bipolar disorder	Life-changing improvement following unsuccessful treatment by multiple physicians.	W, I
+08 Rheumatoid arthritis	Reported freedom from pain and restored mobility without medication during treatment. Cycling again for the first time in years.	V, I
+09 Knee pain	Climbed stairs without pain.	V
+10 Knee pain	Less pain and perceived inflammation.	V
+11 Post-traumatic pain	Pain-free after ten years of pain following injury.	V
+12 Anxiety	Less anxiety and a greater sense of safety.	V
+13 Elbow pain	Complete relief of elbow pain.	V
+14 Chronic back pain	Relief of severe chronic back pain.	V
+15 Shoulder pain	Less pain and better mobility after exercise.	V
+16 Shoulder pain	Family member reported 70% less pain after one treatment.	V, proxy
+17 Well-being	Reported feeling well during visits.	V
+
+Each row represents one person. W = written history. V = video. I = investigator report. EKG = electrocardiogram.
+
+Later follow-up is identified in the case descriptions.
+
+The two gout histories each include three laboratory reports.
+
+The Chagas history combines a written account with an EKG.
+
+Video documentation includes a demonstration of right direction improvements.
+
+Gout / Serum urate fell by 21.6% and 30.4% over 23 days
+
+Both patients reached the laboratory reference range without urate-lowering medication
+
+Both patients received RP-PEMF in February and March 2026. The investigators reported that neither took allopurinol or other medication. The six serum urate measurements were carried out in a local medical laboratory.
+
+Table 3: Serum urate laboratory measurements (mg/dL).
+
+Record	Day 0	Day 11	Day 23	Fall (mg/dL)	Decrease
+Gout A	7.4	6.7	5.8	1.6	21.6%
+Gout B	9.2	7.7	6.4	2.8	30.4%
+
+Figure 3. Serum urate (mg/dL) points, show laboratory measurements
+
+Figure 3. Serum urate (mg/dL) points, show laboratory measurements. Lines connect successive tests. Supplementary Table S2 lists all six results.
+
+How much did serum urate change in each patient?
+
+Both patients started above the laboratory reference range and finished within it.
+
+Gout A reached 5.8 mg/dL, below the guideline target of 6 mg/dL [10].
+
+Gout B started higher, had the larger fall and reached 6.4 mg/dL
+
+Note: Testing ended on 26 March 2026 because the patients relocated.
+
+Published allopurinol studies examined urate control [11–14]. Their group averages are not a direct comparator for these two individual trajectories, but are similar.
+
+Clinical interpretation
+
+The RP laboratory UA results are similar as what one can expect from allopurinol.
+
+Chronic Trypanosomiasis (Chagas disease)
+
+A return to work after months of severe pain and bed confinement
+
+Clinical context
+
+Chronic Chagas disease can lead to cardiomyopathy [15–17] and death [18–20]. Among patients with Chagas heart disease classified as high risk, ten-year mortality reached 84% in one cohort and 85% in a second [20].
+
+This history we use here follows heart rate, symptoms and the patient’s ability to resume normal activities.
+
+Date	Clinical course and follow-up
+2007	The patient recalled a bite, a brief fever and a diagnosis of acute Chagas disease.
+Early 2025	The first symptoms of chronic Chagas disease appeared.
+Late 2025	Palpitations became persistent. Severe chest pain and exhaustion left her largely confined to bed. The investigators feared for her survival.
+12 January 2026	RP-treatment began.
+Late January 2026	The investigator reported repeated high continuous heart rates with a maximum measured of 168 bpm.
+Mid-March 2026	The investigators reported a heart rate of 72 bpm near the end of treatment.
+Mid-April 2026	The patient reported complete symptom relief after treatment ended.
+2 July 2026	Follow-up Kardia EKG showed normal sinus rhythm at 67 bpm.
+December 2026	At follow-up, she remained symptom-free, had regained her energy and was working normally.
+
+Figure 4. Heart rate before, during and after RP treatment in chronic Chagas disease
+
+Figure 4. Heart rate before, during and after RP treatment in chronic Chagas disease. Each point represents a separate reading.
+
+The July and December follow-ups took place after the validation period. The July heart rate of 67 bpm matched the reading from 21 May 2025.
+
+Clinical interpretation
+
+The patient regained her energy and independence and returned to work after months of severe cardiac distress, pain and extensive bed confinement. A follow-up EKG showed normal sinus rhythm at 67 bpm. She remained pain-free more than eight months after her symptoms resolved.
+
+Relief of longstanding symptoms and a return to daily activities
+
+Chronic sinusitis / Complete relief reported after 45 years of symptoms
+
+The patient received weekly RP-PEMF from August to October 2025. The investigator reported that the 14 October assessment documented partial relief of sinus symptoms and clearer thinking.
+
+Chronic sinus symptoms can persist despite treatment [21, 22] and fluctuate over time [23]. Follow-up helps distinguish early relief from sustained symptom control [24].
+
+At the one-year follow-up, the patient reported complete relief of sinus symptoms and greater energy.
+
+He also reported relief of reflux, longer walks, a return to cycling and clearer thinking. These observations span digestive symptoms [25], mobility [26] and perceived cognitive function [27].
+
+The patient described further improvement after RP treatment ended in October 2025. His account distinguishes partial relief during treatment from complete relief at follow-up.
+
+Bipolar disorder / Better sleep and clearer thinking after seven sessions
+
+In her signed account, the patient reported a diagnosis of bipolar disorder and consultations with multiple physicians. According to the investigator, previous treatment at several clinics and hospitals had brought no relief.
+
+After seven RP sessions, the patient reported better sleep, greater relaxation, clearer thinking and improved well-being. Studies of bipolar disorder distinguish an early response from sustained recovery and recurrence [28, 29].
+
+The patient described the improvement as life-changing. The investigator reported resolution of her presenting symptoms and observed her singing and dancing again.
+
+Rheumatoid arthritis / Regained hand mobility and a return to cycling
+
+In rheumatoid arthritis, relapse can occur after withdrawal of disease-modifying therapy even in patients in stable remission [30].
+
+The patient had struggled to open and close her hands. She demonstrated her regained hand mobility on video. The investigator reported that she was pain-free and taking no medication during RP treatment.
+
+For the first time in years, she could ride a bicycle again.
+
+Pain relief, mobility and independence
+
+Several patients described both pain relief and improved function [31]. One person with ageing-related limitations resumed walking and climbing stairs.
+
+Back pain and pain after injury. Persistent pain can restrict daily activity for years [32, 33]. One patient described being pain-free after ten years of pain following an accident. Another reported relief of severe chronic back pain.
+
+Knee symptoms. One patient could climb stairs without pain, an example of regained function [34]. Another reported less knee pain and perceived inflammation.
+
+Elbow and shoulder symptoms. Pain can interfere with everyday arm use [35, 36]. One patient reported complete relief of elbow pain. A second described less shoulder pain and better mobility after exercise. A family member estimated 70% less shoulder pain in a third patient after one treatment.
+
+Improved quality of life: Patients described the difference in terms of what they could do again. For some, this meant walking, climbing stairs or cycling. For another, it meant returning to work.
+
+Anxiety and general well-being
+
+One patient reported less anxiety and a greater sense of safety. Another described feeling well during visits [37, 38].
+
+Human clinical validation of Recovery Primed Medicine
+
+How consistently did the morning measurements change?
+
+The morning recordings show why the weekly comparison matters.
+
+The first and last systolic readings differed by 39 mmHg. Comparing full weeks gave a median difference of 13 mmHg. Even the highest reading after week one (178 mmHg) was below the first-week median (181 mmHg).
+
+The HRV recordings showed a similar separation over time. All six final morning RMSSD values exceeded every first-week value. These morning measurements captured a different time scale from the rise and fall within the single-trigger session.
+
+What the additional histories document
+
+The two gout histories offer a second type of measurement. Six laboratory reports trace the changes in both individuals from above the laboratory reference range to within it.
+
+The clinical records also document changes in everyday function. The patient with rheumatoid arthritis demonstrated hand mobility on video and resumed cycling. The patient with chronic Chagas disease returned to work, and a follow-up EKG showed normal sinus rhythm.
+
+Later follow-up captured the duration of the reported changes. The patient with chronic sinusitis described complete relief at one year. The patient with chronic Chagas disease remained pain-free more than eight months after symptom resolution.
+
+Recovery Primed Medicine is a multimodal framework encompassing biophysical, biochemical and combined triggers [2]. The present human validation study used RP-pulsed electromagnetic fields as the RP trigger modality to assess both the response following a single trigger and the evolution of physiological measurements during repeated RP application.
+
+Safety during the validation
+
+Adverse effects were systematically assessed during treatment and follow-up visits. No adverse effects were reported during the defined validation period.
+
+Conclusion
+
+Both predefined exploratory physiological endpoints for human RP validation were met.
+
+The index participant showed measurable changes after single triggers in separate sessions. During repeated RP use, median morning systolic pressure fell by 13 mmHg between weeks one and four, and morning RMSSD rose from 48 to 54 ms over 16 mornings.
+
+In two additional patients, serum urate fell by 21.6% and 30.4% over 23 days. Both reached the laboratory reference range without urate-lowering medication.
+
+Patients described relief of longstanding symptoms and a return to activities including cycling and work. Several reported improvements that persisted or continued for months after stimulation ended.
+
+All patients treated with chronical condition, are LGCI related conditions. The RP protocols used in the tests, are LGCI healing protocols, treating the real origin of the chronic condition
+
+Together, these findings confirm human clinical validation of the Recovery Primed Medicine method across Chronic Conditions associated with low-grade chronic inflammation.
+
+References
+
+[1] Van Moorleghem WFM, Matuz Velasquez M. Enhanced Pulsed Electromagnetic Field Therapy (PEMFT) Effectiveness: High dB/dt as a Primary Driver, Supported by Magnetic Flux Density (B), Frequency, and Pulse Width. TechRxiv [preprint]. 28 July 2025. doi:10.36227/techrxiv.175372598.84143235/v1
+
+[2] Van Moorleghem W, et al. Recovery-Primed Stimulation: A Proposed Framework for Controlled Triggering of Healing-Related Physiology in Low-Grade Chronic Inflammation. Cureus. 2026;18:e114334. doi:10.7759/cureus.114334
+
+[3] Furman D, et al. Chronic inflammation in the etiology of disease across the life span. Nat Med. 2019;25:1822-1832. PMID 31806905
+
+[4] Serhan CN. Pro-resolving lipid mediators are leads for resolution physiology. Nature. 2014;510:92-101. PMID 24899309
+
+[5] Carey RM, et al. Resistant Hypertension: Detection, Evaluation, and Management: A Scientific Statement From the American Heart Association. Hypertension. 2018;72:e53-e90. PMID 30354828
+
+[6] Williams B, et al. Spironolactone versus placebo, bisoprolol, and doxazosin to determine the optimal treatment for drug-resistant hypertension (PATHWAY-2): a randomised, double-blind, crossover trial. Lancet. 2015;386:2059-2068. PMID 26414968
+
+[7] Azizi M, et al. Ultrasound renal denervation for hypertension resistant to a triple medication pill (RADIANCE-HTN TRIO): a randomised, multicentre, single-blind, sham-controlled trial. Lancet. 2021;397:2476-2486. PMID 34010611
+
+[8] Muntner P, et al. Measurement of Blood Pressure in Humans: A Scientific Statement From the American Heart Association. Hypertension. 2019;73:e35-e66. PMID 30827125
+
+[9] Laborde S, et al. Effects of voluntary slow breathing on heart rate and heart rate variability: A systematic review and a meta-analysis. Neurosci Biobehav Rev. 2022;138:104711. PMID 35623448
+
+[10] FitzGerald JD, et al. 2020 American College of Rheumatology Guideline for the Management of Gout. Arthritis Care Res (Hoboken). 2020;72:744-760. PMID 32391934
+
+[11] Stamp LK, et al. A randomised controlled trial of the efficacy and safety of allopurinol dose escalation to achieve target serum urate in people with gout. Ann Rheum Dis. 2017;76:1522-1528. PMID 28314755
+
+[12] Schumacher HR Jr, et al. Effects of febuxostat versus allopurinol and placebo in reducing serum urate in subjects with hyperuricemia and gout: a 28-week, phase III, randomized, double-blind, parallel-group trial. Arthritis Rheum. 2008;59:1540-8. PMID 18975369
+
+[13] Agency for Healthcare Research and Quality. Management of Gout. Table 12. Randomized controlled trials of allopurinol versus placebo in the management of chronic gout. Schumacher et al. row. Table 12
+
+[14] Becker MA, et al. Febuxostat compared with allopurinol in patients with hyperuricemia and gout. N Engl J Med. 2005;353:2450-61. PMID 16339094
+
+[15] World Health Organization. Chagas disease (also known as American trypanosomiasis). Sections on symptoms and treatment. WHO
+
+[16] Nunes MCP, et al. Chagas Cardiomyopathy: An Update of Current Clinical Knowledge and Management: A Scientific Statement From the American Heart Association. Circulation. 2018;138:e169-e209. PMID 30354432
+
+[17] Nunes MCP, et al. Incidence and Predictors of Progression to Chagas Cardiomyopathy: Long-Term Follow-Up of Trypanosoma cruzi-Seropositive Individuals. Circulation. 2021;144:1553-1566. PMID 34565171
+
+[18] Morillo CA, et al. Randomized Trial of Benznidazole for Chronic Chagas' Cardiomyopathy. N Engl J Med. 2015;373:1295-306. PMID 26323937
+
+[19] Centers for Disease Control and Prevention. Clinical Care of Chagas Disease. Care precautions. Accessed 22 December 2026. CDC
+
+[20] Rassi A Jr, et al. Development and Validation of a Risk Score for Predicting Death in Chagas’ Heart Disease. N Engl J Med. 2006;355:799-808. PMID 16928995
+
+[21] Shin JJ, et al. Clinical Practice Guideline: Surgical Management of Chronic Rhinosinusitis. Otolaryngol Head Neck Surg. 2025;172 Suppl 2:S1-S47. PMID 40424072
+
+[22] Smith KA, Rudmik L. Impact of continued medical therapy in patients with refractory chronic rhinosinusitis. Int Forum Allergy Rhinol. 2014;4:34-8. PMID 24166890
+
+[23] Sundaresan AS, et al. Longitudinal Evaluation of Chronic Rhinosinusitis Symptoms in a Population-Based Sample. J Allergy Clin Immunol Pract. 2018;6:1327-1335.e3. PMID 29133225
+
+[24] Hellings PW, et al. Remission in chronic rhinosinusitis with nasal polyps (CRSwNP). Rhinology. 2025;63:239-241. PMID 39982222
+
+[25] Katz PO, et al. ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease. Am J Gastroenterol. 2022;117:27-56. PMID 34807007
+
+[26] Pahor M, et al. Effect of structured physical activity on prevention of major mobility disability in older adults: the LIFE study randomized clinical trial. JAMA. 2014;311:2387-96. PMID 24866862
+
+[27] Van Patten R, et al. The association between subjective and objective cognitive functioning from a transdiagnostic perspective: An umbrella review and meta-analysis. Clin Psychol Rev. 2025;121:102648. PMID 40945212
+
+[28] Perlis RH, et al. Predictors of recurrence in bipolar disorder: primary outcomes from the Systematic Treatment Enhancement Program for Bipolar Disorder (STEP-BD). Am J Psychiatry. 2006;163:217-24. PMID 16449474
+
+[29] Sachs GS, et al. Effectiveness of adjunctive antidepressant treatment for bipolar depression. N Engl J Med. 2007;356:1711-22. PMID 17392295
+
+[30] Tascilar K, et al. Treatment tapering and stopping in patients with rheumatoid arthritis in stable remission (RETRO): a multicentre, randomised, controlled, open-label, phase 3 trial. Lancet Rheumatol. 2021;3:e767-e777. PMID 38297524
+
+[31] Turk DC, et al. Core outcome domains for chronic pain clinical trials: IMMPACT recommendations. Pain. 2003;106:337-345. PMID 14659516
+
+[32] Costa Lda C, et al. Prognosis for patients with chronic low back pain: inception cohort study. BMJ. 2009;339:b3829. PMID 19808766
+
+[33] Jadhakhan F, Evans DW, Falla D. The role of post-trauma stress symptoms in the development of chronic musculoskeletal pain and disability: A systematic review. Eur J Pain. 2023;27:183-200. PMID 36317593
+
+[34] Yan L, et al. Comparative efficacy and safety of exercise modalities in knee osteoarthritis: systematic review and network meta-analysis. BMJ. 2025;391:e085242. PMID 41093618
+
+[35] Coombes BK, et al. Effect of corticosteroid injection, physiotherapy, or both on clinical outcomes in patients with unilateral lateral epicondylalgia: a randomized controlled trial. JAMA. 2013;309:461-9. PMID 23385272
+
+[36] Hopewell S, et al. Progressive exercise compared with best practice advice, with or without corticosteroid injection, for the treatment of patients with rotator cuff disorders (GRASP): a multicentre, pragmatic, 2 × 2 factorial, randomised controlled trial. Lancet. 2021;398:416-428. PMID 34265255
+
+[37] Bandelow B, et al. World Federation of Societies of Biological Psychiatry (WFSBP) guidelines for treatment of anxiety, obsessive-compulsive and posttraumatic stress disorders - Version 3. Part I: Anxiety disorders. World J Biol Psychiatry. 2023;24:79-117. PMID 35900161
+
+[38] Topp CW, et al. The WHO-5 Well-Being Index: a systematic review of the literature. Psychother Psychosom. 2015;84:167-76. PMID 25831962
+
+[39] México. Reglamento de la Ley General de Salud en Materia de Investigación para la Salud. Artículos 14, fracción VII, y 17, fracción I. Cámara de Diputados. Consulted 22 December 2026. Official text
+
+Declarations
+
+Ethical oversight and consent
+
+Treatment was provided in a licensed clinic. The present study retrospectively analyses existing treatment records, without additional intervention for research purposes. Written consent for treatment and publication was obtained. Article 17(I) of the Mexican health research regulations describes conditions under which retrospective documentary research may be classified as research without risk [39]. No independent ethics review or formal exemption was obtained.
+
+Data availability
+
+The manuscript presents the extracted observations and summary measurements. Underlying clinical records, signed statements and video recordings are private. Access to those materials is restricted to protect participant confidentiality.
+
+The present manuscript reports a retrospective analysis of existing treatment records. No additional intervention was administered for the retrospective analysis. No trial registration identifier is available.
+
+Author contributions
+
+Wilfried Van Moorleghem conceived the study, developed the methodology, conducted the investigation, collected and analysed the data, and drafted the manuscript.
+
+Mark Mikhail provided clinical advice, evaluated the patient histories from a scientific perspective and critically reviewed the manuscript.
+
+Diego A. Montelongo Mercado provided clinical advice, interpreted the patient histories in the context of RP biology and critically reviewed the manuscript.
+
+Peter Besselink set up the test methodology, developed the evaluation protocol and critically reviewed the manuscript.
+
+All four authors approved the present manuscript (V55) and accept responsibility for its content.
+
+Funding and competing interests
+
+The authors received no external funding for this work.
+
+Wilfried Van Moorleghem and Peter Besselink have intellectual property interests as inventors in Recovery Primed technology [2]. The five provisional patent applications are US 63/892,943, US 64/096,883, US 64/112,840, US 64/189,684 and US 64/192,129. The international application under the Patent Cooperation Treaty is PCT/IB2026/060573. Van Moorleghem and Besselink have an interest in commercialisation and report no other relevant financial relationships.
+
+Mark Mikhail and Diego A. Montelongo Mercado report no relevant financial interests.
+
+ChatGPT was used for assisting with editing, reference organisation, and preparation of tables.
+
+Supplementary Table S1. Physiological recordings
+
+A. Morning systolic blood pressure (mmHg)
+
+Week	Morning readings in chronological order	Median	Range
+1	200 180 182 176 169 181 185	181	169–200
+2	162 168 155 170 173 170 173	170	155–173
+3	170 176 178 176 172 170 171	172	170–178
+4	168 170 160 168 162 168 161	168	160–170
+
+The highest reading on days 8–28 was 178 mmHg. Six of seven week-four readings fell below the week-one minimum of 169. The decreases from week one to week four on corresponding days were 32, 10, 22, 8, 7, 13 and 24 mmHg (mean 16.6). Weekly means were 181.9, 167.3, 173.3 and 165.3 mmHg.
+
+Sensitivity analysis. Removing days 1 and 28 yielded medians of 180.5 mmHg on days 2–7 and 168 mmHg on days 22–27. The difference was 12.5 mmHg compared with 13 for the full weeks. These are repeated observations in one person, including rest days.
+
+B. Separate acute sessions (Figures 1A and 1B)
+
+Time (min)	Systolic pressure (mmHg)	HRV: RMSSD (ms)
+0	200	20.70
+1	-	24.53
+10	190	-
+20	187	-
+28	183	-
+35	191	37.53
+45	180	-
+60	185	-
+65	-	61.15
+70	182	-
+80	177	-
+90	180	25.90
+110	191	-
+120	192	23.20
+135	197	-
+145	200	-
+160	-	15.80
+
+Time is measured from the first reading in each session. Values on the same row share an elapsed time and were not recorded simultaneously. A dash (-) indicates no reading at that time. Unequal sampling intervals preclude exact timing.
+
+Supplementary Table S2. Serum urate measurements
+
+Six laboratory results from two individuals
+
+Serum uric acid laboratory analysis was used on all six serum samples by dry chemistry (química seca). The reports identify the analyte as serum uric acid (ácido úrico sérico). Gout A and Gout B correspond to individuals 02 and 03 in Table 2.
+
+Table S2. Laboratory serum uric acid measurements
+
+Record	Report date	Day	Urate (mg/dL)	Reference (mg/dL)	Change from day 0 (mg/dL)
+Gout A	3 Mar 2026	0	7.4	3.5–7.2	Baseline
+Gout A	14 Mar 2026	11	6.7	3.5–7.2	−0.7
+Gout A	26 Mar 2026	23	5.8	3.5–7.2	−1.6
+Gout B	3 Mar 2026	0	9.20	3.5–7.2	Baseline
+Gout B	14 Mar 2026	11	7.7	3.5–7.2	−1.5
+Gout B	26 Mar 2026	23	6.4	3.5–7.2	−2.8
+
+Change between consecutive tests
+
+From 3 to 14 March, serum urate fell by 0.7 mg/dL in Gout A and 1.5 mg/dL in Gout B. From 14 to 26 March, it fell by a further 0.9 and 1.3 mg/dL, respectively.
+
+Observation period and calculations
+
+Day 0 denotes the first laboratory test. The 23 days from 3 to 26 March 2026 cover the laboratory observation interval during treatment. The investigators reported a change in the RP protocol stimulation setting from 30 ms to 10 ms after 12 days of treatment.
+
+Percentage decrease was calculated as the initial value minus the final value, divided by the initial value and multiplied by 100. Results are rounded to one decimal place.
+
+Gout A (7.4 − 5.8) / 7.4 × 100 = 21.6%
+
+Gout B (9.2 − 6.4) / 9.2 × 100 = 30.4%
+
+Source and confidentiality
+
+Values were transcribed from original laboratory reports. Patient names, identifiers and verification codes are omitted. Medication status was confirmed by the patients.

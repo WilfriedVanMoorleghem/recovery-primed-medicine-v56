@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wilfriedvanmoorleghem.github.io/recovery-primed-medicine-v56/sitemap.xml
